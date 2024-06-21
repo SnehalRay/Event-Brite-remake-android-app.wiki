@@ -2,12 +2,12 @@
 
 | CCID     | Name |
 | ----------- | ----------- |
+|snehal1 | Snehal Ray |
 | anwen1       | Anwen Li       |
 | dolor | Aivan Dolor      |
 | syjermel | Syjer Mel Asuncion |
 | edirisin | Akilia Edirisinghe |
 | schan5 | Samuel Chan |
-|snehal1 | Snehal Ray |
 
 # Project Milestones
 - Part 1
